@@ -195,9 +195,9 @@ python train_model.py
 ## 👨‍💻 Developed By
 
 **Gowtham R**
-B.E. Computer Science and Business Systems (CSBS)
-Mini Project — 2024
-Chennai, Tamil Nadu
+B.Tech. Computer Science and Business Systems (CSBS)
+Mini Project — 2025
+
 
 ---
 
